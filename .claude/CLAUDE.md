@@ -4,7 +4,7 @@
 
 AI-BOS — автономная система управления бизнесом на базе искусственного интеллекта.
 
-**Цель:** $1B valuation через 18-24 месяца  
+**Цель:** $1B valuation через 18-24 месяца
 **Stack:** Next.js (frontend), FastAPI (backend), PostgreSQL + Supabase (data), LangGraph (AI agents)
 
 ---
@@ -102,6 +102,7 @@ ai-bos/
 ├── docs/                  # Documentation
 └── .claude/               # ECC configuration
     ├── CLAUDE.md          # This file
+    ├── TOKEN_OPTIMIZATION.md  # Model selection strategy
     ├── rules/             # Coding rules
     ├── agents/            # Agent definitions
     └── skills/            # Skill definitions
@@ -177,7 +178,7 @@ Bank APIs → Data Normalization → Analysis → Forecasting → Reports → UI
 
 ### Git Workflow
 - **Main:** `main` (защищена)
-- **Features:** `feature/HOU-XX-description`
+- **Features:** `feat/HOU-XX-description`
 - **Commits:** Conventional commits
 - **PR:** обязательный code review
 
@@ -240,4 +241,34 @@ npm run dev
 
 ---
 
-*Everything Claude Code integration active*
+## ECC Integration
+
+### Rules
+- `.claude/rules/common.md` — общие правила Python
+- `.claude/rules/python-backend.md` — FastAPI + LangGraph паттерны
+- `.claude/rules/ai-agents.md` — паттерны AI агентов
+
+### Agents
+- `code-reviewer` — Code review для Python/TypeScript
+- `security-reviewer` — Security scanning
+
+### Skills
+- `security-review` — Сканирование на уязвимости
+- `python-patterns` — Проверка паттернов Python
+
+### Useful Commands
+
+```bash
+# Run security scan
+/skill security-review backend/
+
+# Check Python patterns
+/skill python-patterns check
+
+# Format code
+/skill python-patterns fix
+```
+
+---
+
+*Everything Claude Code v2 — updated 2026-03-25*

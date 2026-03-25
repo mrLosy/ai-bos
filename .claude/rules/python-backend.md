@@ -1,8 +1,8 @@
 ---
-globs: ["src/**/*.py", "*.py"]
+globs: ["backend/**/*.py", "*.py"]
 ---
 
-# Python Backend Rules — FastAPI & aiogram
+# Python Backend Rules — FastAPI & LangGraph
 
 ## Code Style
 

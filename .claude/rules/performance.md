@@ -2,7 +2,8 @@
 
 ## Model Selection Strategy
 
-**Haiku 4.5** (90% of Sonnet capability, 3x cost savings):
+**Haiku 4.5** (90% of Sonnet capability, ~75% cost savings):
+- Simple classification tasks in LangGraph nodes
 - Lightweight agents with frequent invocation
 - Pair programming and code generation
 - Worker agents in multi-agent systems
@@ -11,11 +12,23 @@
 - Main development work
 - Orchestrating multi-agent workflows
 - Complex coding tasks
+- Standard AI agent analysis nodes
 
 **Opus 4.5** (Deepest reasoning):
-- Complex architectural decisions
+- Complex architectural decisions (AI CEO strategic planning)
 - Maximum reasoning requirements
-- Research and analysis tasks
+- Research and financial analysis tasks
+- Multi-step decision making
+
+## AI-BOS Agent Model Mapping
+
+| Agent | Recommended Model | Reason |
+|-------|------------------|--------|
+| AI CEO | Opus 4.5 | Strategic decisions require deep reasoning |
+| AI CFO | Sonnet 4.6 | Financial analysis, forecasting |
+| AI CMO | Sonnet 4.6 | Marketing optimization, A/B testing |
+| AI COO | Haiku 4.5 | Operational tasks, status checks |
+| Classification | Haiku 4.5 | Simple routing/classification |
 
 ## Context Window Management
 
@@ -48,8 +61,10 @@ For complex tasks requiring deep reasoning:
 
 ## Build Troubleshooting
 
-If build fails:
-1. Use **build-error-resolver** agent
-2. Analyze error messages
-3. Fix incrementally
-4. Verify after each fix
+If Python backend fails:
+1. Check `ruff check backend/` for lint errors
+2. Check `mypy backend/` for type errors
+3. Check `pytest tests/` for test failures
+4. Fix incrementally, verify after each fix
+
+See `TOKEN_OPTIMIZATION.md` for automated model selection in the swarm.
